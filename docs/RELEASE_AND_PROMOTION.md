@@ -2,7 +2,8 @@
 
 > 参照《喵塔叠叠乐》与《梁山花牌局》9 端全平台发布体系构建，完整集成 20 关 Matter.js 自动化物理校验、4MB 小游戏主包预算控制、微信深度加固与 CI 上传脚本，以及 OhMyGame Studio `game_use` 试玩桥接。  
 > 在线试玩：**[GitHub Pages](https://pan-yee.github.io/ai-game-pingheng/)** · **[Netlify](https://pingheng-panyee.netlify.app/)** · **[Cloudflare Pages](https://ai-game-pingheng.pages.dev/)**  
-> 仓库与发布包：**[GitHub Repository](https://github.com/pan-yee/ai-game-pingheng)** · **[GitHub Release v1.0.0](https://github.com/pan-yee/ai-game-pingheng/releases/tag/v1.0.0)** · **[更新日志](../CHANGELOG.md)**
+> 仓库与发布包：**[GitHub Repository](https://github.com/pan-yee/ai-game-pingheng)** · **[GitHub Release v1.0.0](https://github.com/pan-yee/ai-game-pingheng/releases/tag/v1.0.0)** · **[更新日志](../CHANGELOG.md)**  
+> 配套宣发文档：**[海内外一键推广文案包](SOCIAL_PROMO_KIT.md)** · **[10 天全平台内容日历](TEN_POST_CONTENT_CALENDAR.md)**
 
 ---
 
