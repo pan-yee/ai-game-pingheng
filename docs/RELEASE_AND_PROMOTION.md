@@ -1,7 +1,7 @@
 # 《千万别倒！万物支撑物理思考题》全平台发布与商店资料手册 (`v1.0.0`)
 
 > 参照《喵塔叠叠乐》与《梁山花牌局》9 端全平台发布体系构建，完整集成 20 关 Matter.js 自动化物理校验、4MB 小游戏主包预算控制、微信深度加固与 CI 上传脚本，以及 OhMyGame Studio `game_use` 试玩桥接。  
-> 在线试玩：**[GitHub Pages](https://pan-yee.github.io/ai-game-pingheng/)** · **[Netlify](https://pingheng-panyee.netlify.app/)** · **[Cloudflare Pages](https://ai-game-pingheng.pages.dev/)**  
+> 在线试玩：**[GitHub Pages](https://pan-yee.github.io/ai-game-pingheng/)** · **[Netlify](https://pingheng-panyee.netlify.app/)** · **[Cloudflare Pages](https://ai-game-pingheng.pages.dev/)** · **[itch.io](https://pan-yee.itch.io/dont-fall-physics-puzzle)** · **[Game Jolt](https://gamejolt.com/games/dont-fall-physics-puzzle/1125223)**  
 > 仓库与发布包：**[GitHub Repository](https://github.com/pan-yee/ai-game-pingheng)** · **[GitHub Release v1.0.0](https://github.com/pan-yee/ai-game-pingheng/releases/tag/v1.0.0)** · **[更新日志](../CHANGELOG.md)**  
 > 配套宣发文档：**[海内外一键推广文案包](SOCIAL_PROMO_KIT.md)** · **[10 天全平台内容日历](TEN_POST_CONTENT_CALENDAR.md)**
 
@@ -17,9 +17,10 @@
 | **微信小游戏** | `minigame/` + `release/wechat-minigame-1.0.0.zip` | **1.74 MB / 4.00 MB**（ZIP 1.59 MB） | **打包校验通过（含深度加固配置）** | 微信开发者工具导入 `minigame/` 或填写真实 `appid` 后执行 `npm run upload:wechat` |
 | **抖音小游戏** | `douyin-minigame/` + `release/douyin-minigame-1.0.0.zip` | **1.74 MB / 4.00 MB**（ZIP 1.59 MB） | **打包校验通过（含 `tt` 自动录屏分享）** | 字节开发者工具导入 `douyin-minigame/` 或上传 ZIP |
 | **小红书小游戏** | `dist-platforms/xiaohongshu/` + `release/xiaohongshu-minigame-1.0.0.zip` | **1.74 MB / 4.00 MB**（ZIP 1.59 MB） | **打包校验通过** | 执行 `npm run build:xiaohongshu` / `npm run upload:xiaohongshu` |
-| **TapTap 小游戏** | `release/taptap-h5-1.0.0.zip` | **1.59 MB** | **标准 H5 ZIP 包已生成（同步挂 GitHub Release）** | TapTap 开发者中心上传 `taptap-h5-1.0.0.zip`，竖屏 `450×800` |
-| **itch.io / Game Jolt** | `release/dont-fall-h5-1.0.0.zip` | **1.59 MB** | **海外免软著 H5 ZIP 与商店图包已就绪** | 上传 ZIP（勾选 `Play in browser`，Viewport `450×800`）+ `release/promo/itch-cover.jpg` |
-| **CrazyGames / Poki** | `release/crazygames-h5-1.0.0.zip` | **1.59 MB** | **零子目录扁平化直传包已就绪** | 上传扁平 ZIP + `release/promo/og-cover.jpg` 与 5 张实机截图 |
+| **TapTap 小游戏** | App `1124796` + `release/taptap-h5-1.0.0.zip`（包体 ID `687828`） | **1.59 MB** | **全资料/高清素材/协议/包体 100% 完成（待配额冷却一键提审）** | https://developer.taptap.cn/v3/550617/app/1124796/store/update （滚动 24h 配额重置后点击「提交审核」） |
+| **itch.io** | Game ID `5507134` (`dont-fall-h5-1.0.0.zip`) | **1.59 MB** | **已公开发布上线（Public · 内嵌试玩实测通过）** | https://pan-yee.itch.io/dont-fall-physics-puzzle （`450×800` 网页直玩 + 封面 + 5 张截图） |
+| **Game Jolt** | Game ID `1125223` (`dont-fall-h5-1.0.0.zip`) | **1.59 MB** | **已公开发布上线（Published · HTML5 Play 激活）** | https://gamejolt.com/games/dont-fall-physics-puzzle/1125223 （`450×800` HTML5 构建 + 全年龄分级） |
+| **CrazyGames** | Draft `c0ddc337`（52 项零子目录扁平 HTML5 散文件） | **1.70 MB** | **Step 1 上传 + Step 2 QA 预览通过（草稿已保存）** | https://developer.crazygames.com/games/c0ddc337-1824-42ce-9f09-dfcda56583e2 （普通 Chrome 放行弹窗点 `Go to QA -> Continue` 解锁 Step 3） |
 
 ---
 

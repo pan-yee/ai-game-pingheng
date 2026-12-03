@@ -4,6 +4,8 @@
 > - **GitHub Pages（直链极速版）**：https://pan-yee.github.io/ai-game-pingheng/
 > - **Netlify 镜像**：https://pingheng-panyee.netlify.app/
 > - **Cloudflare Pages 全球边缘加速**：https://ai-game-pingheng.pages.dev/
+> - **itch.io 官方商店页（网页直玩）**：https://pan-yee.itch.io/dont-fall-physics-puzzle
+> - **Game Jolt 官方商店页（网页直玩）**：https://gamejolt.com/games/dont-fall-physics-puzzle/1125223
 > - **全平台 6 端发行包 & 商店宣发图包下载**：https://github.com/pan-yee/ai-game-pingheng/releases/tag/v1.0.0
 
 ---
@@ -46,7 +48,7 @@ Beat all 20 levels to mint your Newton Physics Master Certificate PNG. Only 1.74
 ### 2. Reddit (`r/WebGames` / `r/indiegames` / `r/puzzlegames`)
 
 - **`r/WebGames` Link Post**：
-  - **URL**: `https://pan-yee.github.io/ai-game-pingheng/`（待 itch.io 页面上线后优先换为 itch.io 链接）
+  - **URL**: `https://pan-yee.itch.io/dont-fall-physics-puzzle`（也可使用 `https://pan-yee.github.io/ai-game-pingheng/` 或 `https://gamejolt.com/games/dont-fall-physics-puzzle/1125223`）
   - **Title**: `Don't Fall! – 20-level cartoon physics support puzzle (bamboo, champagne towers, ice-slope fridges & Pisa Noodle Tower)`
   - **First Comment (Dev Note)**：
 ```text

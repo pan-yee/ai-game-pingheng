@@ -1,8 +1,8 @@
 # 千万别倒！（万物支撑物理思考题）
 
 > 20 关高精 Cel-Shaded 2D 物理支撑闯关游戏 · 参照《喵塔叠叠乐》9 端全平台商业化发布体系构建  
-> **在线试玩**：[GitHub Pages](https://pan-yee.github.io/ai-game-pingheng/) · [Netlify](https://pingheng-panyee.netlify.app/) · [Cloudflare Pages](https://ai-game-pingheng.pages.dev/)  
-> **发布与商店手册**：[docs/RELEASE_AND_PROMOTION.md](docs/RELEASE_AND_PROMOTION.md) · [CHANGELOG.md](CHANGELOG.md)
+> **在线试玩**：[GitHub Pages](https://pan-yee.github.io/ai-game-pingheng/) · [Netlify](https://pingheng-panyee.netlify.app/) · [Cloudflare Pages](https://ai-game-pingheng.pages.dev/) · [itch.io](https://pan-yee.itch.io/dont-fall-physics-puzzle) · [Game Jolt](https://gamejolt.com/games/dont-fall-physics-puzzle/1125223)  
+> **发布与商店手册**：[docs/RELEASE_AND_PROMOTION.md](docs/RELEASE_AND_PROMOTION.md) · [docs/SOCIAL_PROMO_KIT.md](docs/SOCIAL_PROMO_KIT.md) · [CHANGELOG.md](CHANGELOG.md)
 
 ![千万别倒！封面](og-cover.jpg)
 
