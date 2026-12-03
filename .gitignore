@@ -1,0 +1,12 @@
+node_modules/
+.netlify/
+.DS_Store
+Thumbs.db
+raw_assets/
+scripts/.verify-bundle.mjs
+scripts/.debug-bundle.mjs
+*.key
+*.pem
+id_rsa.conf
+project.private.config.json
+release/wechat-fortified-*/

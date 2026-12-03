@@ -1,0 +1,9 @@
+{
+  "name": "千万别倒！万物支撑物理思考题",
+  "short_name": "千万别倒",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1c1410",
+  "theme_color": "#c67c35"
+}
