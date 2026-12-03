@@ -10,15 +10,15 @@
 
 | 平台 | 产物 / 标识 | 体积 | 当前状态 | 交付/上架方式 |
 | :--- | :--- | :--- | :--- | :--- |
-| **GitHub Pages** | `gh-pages` 分支 (`dist/`) | ~1.5 MB | **已上线（HTTP 200）** | https://pan-yee.github.io/ai-game-pingheng/ （已配 OpenGraph/SEO 与仓库 Topics） |
-| **Netlify** | `pingheng-panyee` | ~1.5 MB | **已上线（HTTP 200）** | https://pingheng-panyee.netlify.app/ （公开免登录 + 静态资产强缓存） |
-| **Cloudflare Pages** | `ai-game-pingheng` | ~1.5 MB | **已上线（HTTP 200）** | https://ai-game-pingheng.pages.dev/ （全球边缘节点 + 双源容灾） |
-| **微信小游戏** | `minigame/` + `release/wechat-minigame-1.0.0.zip` | **< 1.8 MB / 4 MB** | **打包校验通过（含深度加固配置）** | 微信开发者工具导入 `minigame/` 或填写真实 `appid` 后执行 `npm run upload:wechat` |
-| **抖音小游戏** | `douyin-minigame/` + `release/douyin-minigame-1.0.0.zip` | **< 1.8 MB / 4 MB** | **打包校验通过（含 `tt` 自动录屏分享）** | 字节开发者工具导入 `douyin-minigame/` 或上传 ZIP |
-| **小红书小游戏** | `dist-platforms/xiaohongshu/` + `release/xiaohongshu-minigame-1.0.0.zip` | **< 1.8 MB / 4 MB** | **打包校验通过** | 执行 `npm run build:xiaohongshu` / `npm run upload:xiaohongshu` |
-| **TapTap 小游戏** | `release/taptap-h5-1.0.0.zip` | **~1.5 MB** | **标准 H5 ZIP 包已生成（同步挂 GitHub Release）** | TapTap 开发者中心上传 `taptap-h5-1.0.0.zip`，竖屏 `450×800` |
-| **itch.io / Game Jolt** | `release/dont-fall-h5-1.0.0.zip` | **~1.5 MB** | **海外免软著 H5 ZIP 与商店图包已就绪** | 上传 ZIP（勾选 `Play in browser`，Viewport `450×800`）+ `release/promo/itch-cover.jpg` |
-| **CrazyGames / Poki** | `release/crazygames-h5-1.0.0.zip` | **~1.5 MB** | **零子目录扁平化直传包已就绪** | 上传扁平 ZIP + `release/promo/og-cover.jpg` 与 5 张实机截图 |
+| **GitHub Pages** | `gh-pages` 分支 (`dist/`) | 1.74 MB | **已上线（HTTP 200 实测通过）** | https://pan-yee.github.io/ai-game-pingheng/ （已配 OpenGraph/SEO 与仓库 Topics） |
+| **Netlify** | `pingheng-panyee` | 1.74 MB | **已上线（HTTP 200 实测通过）** | https://pingheng-panyee.netlify.app/ （公开免登录 + 静态资产强缓存） |
+| **Cloudflare Pages** | `ai-game-pingheng` | 1.74 MB | **已上线（HTTP 200 实测通过）** | https://ai-game-pingheng.pages.dev/ （全球边缘节点 + 双源容灾） |
+| **微信小游戏** | `minigame/` + `release/wechat-minigame-1.0.0.zip` | **1.74 MB / 4.00 MB**（ZIP 1.59 MB） | **打包校验通过（含深度加固配置）** | 微信开发者工具导入 `minigame/` 或填写真实 `appid` 后执行 `npm run upload:wechat` |
+| **抖音小游戏** | `douyin-minigame/` + `release/douyin-minigame-1.0.0.zip` | **1.74 MB / 4.00 MB**（ZIP 1.59 MB） | **打包校验通过（含 `tt` 自动录屏分享）** | 字节开发者工具导入 `douyin-minigame/` 或上传 ZIP |
+| **小红书小游戏** | `dist-platforms/xiaohongshu/` + `release/xiaohongshu-minigame-1.0.0.zip` | **1.74 MB / 4.00 MB**（ZIP 1.59 MB） | **打包校验通过** | 执行 `npm run build:xiaohongshu` / `npm run upload:xiaohongshu` |
+| **TapTap 小游戏** | `release/taptap-h5-1.0.0.zip` | **1.59 MB** | **标准 H5 ZIP 包已生成（同步挂 GitHub Release）** | TapTap 开发者中心上传 `taptap-h5-1.0.0.zip`，竖屏 `450×800` |
+| **itch.io / Game Jolt** | `release/dont-fall-h5-1.0.0.zip` | **1.59 MB** | **海外免软著 H5 ZIP 与商店图包已就绪** | 上传 ZIP（勾选 `Play in browser`，Viewport `450×800`）+ `release/promo/itch-cover.jpg` |
+| **CrazyGames / Poki** | `release/crazygames-h5-1.0.0.zip` | **1.59 MB** | **零子目录扁平化直传包已就绪** | 上传扁平 ZIP + `release/promo/og-cover.jpg` 与 5 张实机截图 |
 
 ---
 
